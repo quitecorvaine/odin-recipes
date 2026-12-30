@@ -1,6 +1,6 @@
 ## About
 
-Odin's Kitchen is a recipe website I built with only HTML, as part of [The Odin Project](https://www.theodinproject.com/lessons/foundations-recipes). The home page links to five recipes, and each one has a photo, a description, cooking times, ingredients and steps.
+Odin's Kitchen is a recipe website I built with only HTML, as part of my curriculum . The home page links to five recipes, and each one has a photo, a description, cooking times, ingredients and steps.
 
 ## Recipes
 
